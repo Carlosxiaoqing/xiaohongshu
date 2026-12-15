@@ -10,6 +10,7 @@
 | tool | [退房再看一眼](tool/checkout-sweep/) | 六处查漏、出差与亲子及摄影三类场景可叠加 | [离线 H5 ZIP](tool/checkout-sweep/checkout-sweep-minitool.zip) · [上架资料包（先解压）](tool/checkout-sweep/checkout-sweep-listing.zip) · [填写单](tool/checkout-sweep/listing/PUBLISH.md) |
 | tool | gulu-monsters | 原仓库作品，保留原路径 | [原有 ZIP](tool/gulu-monsters/gulu-monsters-minitool.zip) |
 | skill | [几点出门 · 行程倒推卡](skill/leave-on-time/) | 比较出发方案与到达风险 | [RED Skill ZIP](skill/leave-on-time/leave-on-time.zip) · [上架资料包（先解压）](skill/leave-on-time/leave-on-time-listing.zip) · [填写单](skill/leave-on-time/listing/PUBLISH.md) |
+| skill | [这笔谁来分](skill/trip-split/) | 按每笔参与者均分，扣除已还款，核对到分 | [RED Skill ZIP](skill/trip-split/trip-split.zip) · [上架资料包（先解压）](skill/trip-split/trip-split-listing.zip) · [填写单](skill/trip-split/listing/PUBLISH.md) |
 
 ## 上传前
 
