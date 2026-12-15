@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>退房再看一眼</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <header><span class="badge">CHECK<br>OUT</span><h1>退房再看一眼</h1></header>
+    <noscript>请开启脚本以逐项核对。退房前检查床铺、书桌、浴室、衣柜、保险箱与门口。</noscript>
+    <div id="app" hidden>
+      <div class="row intro"><p>选场景，可叠加</p><button id="restart">重新检查</button></div>
+      <div id="extras"><button aria-pressed="false">＋ 出差</button><button aria-pressed="false">＋ 亲子</button><button aria-pressed="false">＋ 摄影</button></div>
+      <div class="tracker">
+        <div class="row"><h2 id="status" aria-live="polite"></h2><b id="score"></b></div>
+        <div class="track"><div id="filled"></div></div>
+      </div>
+      <div id="map" role="group" aria-label="点选房间分区"></div>
+      <section id="card">
+        <div class="row"><h2 id="zoneTitle" tabindex="-1"></h2><span id="count"></span></div>
+        <p id="tip"></p>
+        <div id="checks" role="group" aria-label="检查项"></div>
+        <button class="action" id="next">下一处</button>
+      </section>
+      <section id="end" hidden>
+        <h2 tabindex="-1" id="finished">这一圈查完了</h2>
+        <p>清单只覆盖常见位置。最后回头看一眼，核对随身包和行李件数，再按酒店要求交还房卡。</p>
+        <button class="action" id="again">回看已勾项目</button>
+      </section>
+      <p class="foot">仅供手动核对 · 不适用的项目确认后也可勾选<br>刷新或退出将清空本次进度</p>
+    </div>
+    <section id="confirm" hidden>
+      <h2 id="ask" tabindex="-1">重新检查这间房？</h2>
+      <p>保留选中的场景，清空所有勾选。取消可继续上次进度。</p>
+      <button class="action" id="cancel">继续上次检查</button>
+      <button id="reset">清空勾选</button>
+    </section>
+  </main>
+</body></html>
