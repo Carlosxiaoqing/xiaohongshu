@@ -1,0 +1,52 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:#f5eedc;color:#283f42;-webkit-text-size-adjust:100%}
+body{margin:0;font:15px/1.5 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;background:linear-gradient(130deg,#fffbf1,#f7efdc 65%,#f5eddc);min-height:100vh}
+main{padding:var(--safe-area-inset-top,0px) 18px calc(20px + var(--safe-area-inset-bottom,0px));max-width:460px;margin:auto}
+@supports (padding:env(safe-area-inset-top)){main{padding-top:var(--safe-area-inset-top,env(safe-area-inset-top));padding-bottom:calc(20px + var(--safe-area-inset-bottom,env(safe-area-inset-bottom)))}}
+h1,h2,p{margin:0}
+button{background:none;font:inherit;padding:0;color:inherit;border:0;min-height:44px;border-radius:10px;touch-action:manipulation;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button:disabled{opacity:.42;cursor:default}
+button:focus{outline:2px dashed #a73528;outline-offset:1px}
+button:focus:not(:focus-visible){outline:none}
+button:active{opacity:.8}
+header,.row,.tabs,#pool,#guide{display:flex;align-items:center}
+header{padding:32px 0 15px}
+header span{font-size:14px;margin-right:11px;font-weight:bold;padding:0 5px;background:#a9382a;color:#fff8df;writing-mode:vertical-rl;line-height:1.35;letter-spacing:2px;border:2px solid #a9382a;box-shadow:inset 0 0 0 1px #f7bcae;height:45px;border-radius:5px;transform:rotate(-5deg);text-align:center}
+h1,#model,#reference,#pool button,.sample b{font-family:"Kaiti SC","KaiTi","Songti SC","Noto Serif CJK SC",serif}
+h1{font-size:25px;letter-spacing:.07em}
+h2{font-size:15px}
+.row,.tabs,#pool{justify-content:space-between}
+.tabs{padding:4px;background:#e9e2d2;border-radius:14px}
+.tabs button{width:32.8%;font-weight:600}
+.tabs [aria-pressed=true]{background:#254a49;color:white}
+#guide{justify-content:center;height:72px;font-size:14px}
+#reference:not(:empty){width:52px;height:52px;line-height:50px;font-size:38px;text-align:center;border:1px solid #ba8275;font-weight:400;background:#fffcf5;margin-right:12px}
+#paper{position:relative;width:100%;max-width:372px;margin:auto;background:#fffdf5;border:1px solid #e4c8ac;padding:9px;box-shadow:0 4px 0 #e7dcc6}
+#square{border:1px solid #bd553f;position:relative;padding-top:100%;overflow:hidden;pointer-events:none}
+#square i{position:absolute;top:50%;left:-22%;border-top:1px dashed #dbb6a7;width:144%}
+#square i:nth-child(2){transform:rotate(90deg)}
+#square i:nth-child(3){transform:rotate(45deg)}
+#square i:nth-child(4){transform:rotate(-45deg)}
+#model,.sample b{position:absolute;left:0;top:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#dab6a7;font-weight:400;line-height:1;font-size:66vw}
+#pad{position:absolute;left:10px;top:10px;width:calc(100% - 20px);height:calc(100% - 20px);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:crosshair}
+#actions{font-size:14px;color:#815344;margin:9px auto;max-width:372px}
+#actions button{padding:0 8px}
+.cta{display:block;background:#a83d2b;color:white;font-size:16px;font-weight:bold;min-height:50px;width:100%;max-width:372px;margin:auto}
+#choose{margin:20px auto 0;max-width:372px}
+#choose span,.foot,.note{font-size:12px;color:#68604f}
+#pool{flex-wrap:wrap;margin-top:9px}
+#pool button{width:18%;background:#fffdf7;margin-bottom:9px;border:1px solid #d4c6af;font-size:24px;position:relative}
+#pool button[aria-pressed=true]{color:#9e281b;background:#ffe9de;border-color:#b7583c;font-weight:bold}
+#pool button.filled:after{content:'';position:absolute;right:4px;bottom:4px;background:#19534b;width:5px;height:5px;border-radius:50%}
+.foot,.note{text-align:center;margin-top:16px;line-height:1.7}
+.note{font-size:15px;margin:12px 0 20px}
+#gallery{display:flex;flex-wrap:wrap;justify-content:space-between}
+.sample{width:48%;margin-bottom:15px;text-align:center;color:#64523d;font-size:13px}
+.sample div{position:relative;padding-top:100%;margin-bottom:6px;background:#fffdf6;border:1px solid #ddbb9a}
+.sample canvas{position:absolute;left:0;top:0;width:100%;height:100%}
+.sample b{font-size:33vw;color:#a83d2b}
+#another{display:block;margin:10px auto;color:#244945;font-weight:600;padding:0 25px}
+@media(min-width:412px){#model{font-size:274px}.sample b{font-size:138px}}
+@media(max-width:350px){main{padding-left:14px;padding-right:14px}header{padding-bottom:12px}#guide{font-size:13px;height:59px}}
+@media(max-height:500px){#paper{max-width:260px}#model{font-size:180px}}

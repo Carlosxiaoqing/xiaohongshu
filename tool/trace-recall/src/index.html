@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>一个字写三遍</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<main>
+<header><span>习字</span><h1>一个字写三遍</h1></header>
+<noscript>打开脚本即可在方格中手写。也可用纸笔按描写、临写、默写的顺序练习。</noscript>
+<div id="editor" hidden>
+  <div class="tabs" id="step" role="group" aria-label="选择练习阶段"><button>1 描写</button><button>2 临写</button><button>3 默写</button></div>
+  <div id="guide"><b id="reference"></b><p id="help"></p></div>
+  <div id="paper">
+    <div id="square"><i></i><i></i><i></i><i></i><b id="model"></b></div>
+    <canvas id="pad" width="840" height="840" aria-label="手写练习区">当前设备不支持手写画布。</canvas>
+  </div>
+  <div class="row" id="actions"><button id="undo">撤销</button><span id="stats" aria-live="polite"></span><button id="clear">清空本格</button></div>
+  <button class="cta" id="next"></button>
+  <div id="choose">
+    <div class="row"><h2>换一个字</h2><span>各自保留本次练习</span></div>
+    <div id="pool"></div>
+  </div>
+</div>
+<div id="result" hidden>
+  <p class="note">写过三遍，再看结构与留白</p>
+  <div id="gallery"></div>
+  <p class="note">上下宽窄有变化吗？哪一笔最容易偏？</p>
+  <button class="cta" id="back">返回练习</button>
+  <button id="another">下一个字</button>
+</div>
+<p class="foot">示字采用设备字体，不是标准笔顺或评分。<br>可用系统截图留存，刷新或退出后笔迹清空。</p>
+</main></body></html>
