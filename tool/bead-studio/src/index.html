@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>一圈好颜色 · 串珠配色室</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="app">
+  <header><div class="logo"><i></i><i></i><i></i><i></i><i></i></div><h1>串珠配色室</h1><span class="stamp">BEAD STUDIO</span></header>
+  <p id="fallback">试配色，估颗数，生成手串用料单。若无法启动，请重新打开小工具。</p>
+  <section id="studio" hidden>
+    <div class="display">
+      <div class="controls"><button id="size"></button><button id="undo" disabled>↶ 撤销</button></div>
+      <div class="ring" id="ring">
+        <div id="cord"></div>
+        <div class="center"><div class="star">✧</div><h2 id="themeName"></h2><p id="summary"></p><p id="estimate"></p></div>
+        <div id="beads"></div>
+      </div>
+      <div class="presets" id="themes" aria-label="整串换色"></div>
+    </div>
+    <div class="editor">
+      <div class="row">
+        <div class="selector">
+          <button id="prev" aria-label="上一颗">‹</button><span id="position" aria-live="polite"></span><button id="next" aria-label="下一颗">›</button>
+        </div>
+        <button class="shuffle" id="shuffle">换个排法</button>
+      </div>
+      <div id="palette" aria-label="单颗换色"></div>
+      <p class="hint">点选珠子，再点颜色。换好后自动选中下一颗。</p>
+    </div>
+    <button id="recipe" class="primary">查看用料与串法 <span>→</span></button>
+    <p class="foot">离线制作 · 退出不保存，请截图留存用料单</p>
+  </section>
+  <section id="sizing" hidden aria-labelledby="sizeTitle">
+    <h2 id="sizeTitle" tabindex="-1">量一量手围</h2>
+    <p>用软尺贴着手腕绕一圈，不留空隙。</p>
+    <div class="stepper"><button id="minus" aria-label="手围减少半厘米">−</button><strong id="wrist"></strong><button id="plus" aria-label="手围增加半厘米">+</button></div>
+    <h3>圆珠直径</h3><div class="choices" id="diameters"></div>
+    <h3>额外松量</h3><div class="choices" id="ease"></div>
+    <div class="fit"><b id="fitCount"></b><p id="fitDetail"></p><p id="resizeNote"></p></div>
+    <button class="primary" id="apply">应用尺寸</button>
+    <button class="back" id="cancel">返回，不修改</button>
+    <p class="note">仅用于等径圆珠。颗数 ≈（手围 + 松量）÷ 珠径 + π，统一单位后向上取整。估算不含绳结、配件和间隙；实物请先试戴再打结。</p>
+  </section>
+  <section id="card" hidden aria-labelledby="cardTitle">
+    <div class="paper">
+      <div class="row"><h2 id="cardTitle" tabindex="-1">用料单</h2><b id="total"></b></div>
+      <p id="details"></p>
+      <div class="line"></div>
+      <div id="inventory"></div>
+      <div class="line"></div>
+      <h3>串珠顺序</h3>
+      <p>从正上方起，顺时针；每行从左到右。</p>
+      <div id="sequence"></div>
+      <p class="note">数字对应上方色号。等径圆珠估算，试戴后再打结。</p>
+    </div>
+    <button id="edit" class="primary">继续调色</button>
+    <p class="foot">用系统截图保留这一页 · 不会上传你的设计</p>
+  </section>
+  <div id="toast" role="status" hidden></div>
+</main>
+<script src="./app.js"></script>
+</body>
+</html>

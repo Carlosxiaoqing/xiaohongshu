@@ -1,0 +1,100 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:#f4e9dc;color:#492d31;min-height:100%;-webkit-text-size-adjust:100%}
+body{margin:0;font:15px/1.55 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;min-height:100vh;background:linear-gradient(155deg,#fff8ec 0%,#f9ede1 55%,#f2dfcf 100%)}
+button{border:0;background:none;font:inherit;color:inherit;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:disabled{opacity:.4;cursor:default}
+button:focus{outline:2px dashed #803c51;outline-offset:2px}
+button:focus:not(:focus-visible){outline:none}
+button:active{opacity:.75}
+h1,h2,h3,p{margin:0}
+h2:focus{outline:0}
+h2{font-size:22px}h3{font-size:15px}
+main{padding:0 18px 24px;max-width:490px;margin:auto;padding-top:var(--safe-area-inset-top,0px);padding-bottom:calc(24px + var(--safe-area-inset-bottom,0px))}
+@supports (padding:env(safe-area-inset-top)){main{padding-top:var(--safe-area-inset-top,env(safe-area-inset-top));padding-bottom:calc(24px + var(--safe-area-inset-bottom,env(safe-area-inset-bottom)))}}
+header,.row,.controls,.presets,.selector,#palette,.stepper,.choices,.lineItem,.seqRow{display:flex;align-items:center;justify-content:space-between}
+header{justify-content:flex-start;min-height:76px;padding-top:22px}
+h1{font-size:21px;letter-spacing:1px}
+.stamp{font:bold 9px/1.2 Georgia,serif;letter-spacing:1.5px;color:#8b635a;margin:4px 0 0 10px}
+.logo{position:relative;width:27px;height:27px;margin-right:9px;transform:rotate(-19deg)}
+.logo i{position:absolute;top:0;left:9px;height:13px;width:10px;border-radius:50%;background:#b53a43;transform-origin:50% 14px}
+.logo i:nth-child(2){transform:rotate(72deg)}.logo i:nth-child(3){transform:rotate(144deg)}.logo i:nth-child(4){transform:rotate(216deg)}.logo i:nth-child(5){transform:rotate(288deg)}
+.logo:after{content:'';position:absolute;top:10px;left:10px;background:#f4cb75;width:8px;height:8px;border-radius:50%}
+.display{border-radius:25px;border:1px solid #e2cbb6;box-shadow:0 4px 0 #eedccc,0 7px 20px rgba(98,41,21,.04);background-color:#f4e7d7;background-image:radial-gradient(#e2cfb8 .7px,transparent .8px),radial-gradient(ellipse at 45% 35%,#fff9ee,rgba(255,250,244,.1));background-size:9px 9px,100% 100%;padding:9px 9px 12px;overflow:hidden}
+.controls{position:relative;z-index:1}
+.controls button,.shuffle{background:#fffaf3;border:1px solid #ead5c2;border-radius:19px;font-size:13px;font-weight:600;min-height:36px;padding:0 12px}
+.ring{position:relative;width:77vw;height:77vw;max-width:312px;max-height:312px;margin:2px auto 8px;}
+#cord{position:absolute;left:6.8%;right:6.8%;top:6.8%;bottom:6.8%;border-radius:50%;border:2px solid #cfac89}
+.center{position:absolute;top:49%;left:50%;transform:translate(-50%,-50%);text-align:center;white-space:nowrap;color:#71514b;pointer-events:none}
+.center h2{color:#532d32;font:700 25px/1.45 "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.09em;margin:0 0 5px}
+.star{font:24px/1.4 Georgia,serif;color:#ac5d35}
+#summary{font-size:14px;letter-spacing:.08em}
+#estimate{font-size:12px}
+.unit{position:relative;display:block;border-radius:50%;background-image:radial-gradient(ellipse at 32% 21%,rgba(255,255,255,.97) 1%,rgba(255,255,255,.86) 5%,rgba(255,255,255,0) 19%),radial-gradient(ellipse at 70% 80%,rgba(255,246,202,.66) 1%,transparent 25%),radial-gradient(ellipse at 38% 33%,rgba(255,255,255,.28) 4%,transparent 40%,rgba(80,32,8,.17) 68%,rgba(56,14,8,.38) 88%);box-shadow:inset 1px 2px 3px rgba(255,255,255,.5),inset -1px -1px 2px rgba(79,25,13,.18),1px 3px 4px rgba(76,32,10,.23)}
+#beads button{position:absolute;transform:translate(-50%,-50%);transition:background-color .18s ease}
+#beads button[aria-pressed=true]{z-index:1}
+#beads button[aria-pressed=true]:after{content:'';position:absolute;top:-4px;bottom:-4px;left:-4px;right:-4px;border-radius:50%;border:2px solid #883048;box-shadow:0 0 0 1px #fff, inset 0 0 0 1px #fff}
+.presets button{font-size:13px;color:#754f48;border-radius:16px;width:24.4%;min-height:38px;line-height:1.2}
+.presets button[aria-pressed=true],.choices button[aria-pressed=true]{background:#673744;color:#fffaf3;font-weight:bold}
+.editor{background:#fffaf2;border:1px solid #edddcb;border-radius:22px;margin:14px 0 12px;padding:10px 12px 12px}
+.selector button,.stepper button{background:#f4e9dc;width:38px;height:38px;font:24px/1 Arial;border-radius:50%}
+#position{font-size:14px;white-space:nowrap;min-width:119px;text-align:center;font-weight:bold}
+.shuffle{color:#a34143}
+#palette{margin:9px 0 4px}
+#palette button{width:19%;font-size:13px;color:#654743;border:1px solid transparent;border-radius:14px;padding:8px 0 5px}
+#palette button[aria-pressed=true]{background:#fbe8dc;border-color:#cd967c;color:#893e38;font-weight:bold}
+#palette .unit{width:32px;height:32px;margin:0 auto 5px}
+.hint,.foot,.note{font-size:12px;color:#856860;text-align:center}
+.hint{margin-top:8px}
+.primary,.back{font-weight:600;font-size:16px;display:block;width:100%;min-height:50px;border-radius:18px;letter-spacing:.035em}
+.primary{background:#a43542;color:white;box-shadow:0 3px 0 #7c2430}
+.primary span{margin-left:5px}
+.foot{margin-top:14px}
+#toast{background:#432d35;color:#fff8e8;border-radius:20px;padding:8px 18px;position:fixed;left:50%;top:20%;transform:translateX(-50%);white-space:nowrap;font-size:13px;z-index:9;pointer-events:none}
+#sizing,.paper{border:1px solid #e6d4c0;padding:20px;border-radius:23px;background:#fffaf2;box-shadow:0 5px 14px rgba(108,59,40,.06)}
+#sizing>p,.paper p{font-size:13px;color:#7a5d54;margin-top:5px}
+.stepper{margin:22px 0;justify-content:center}
+.stepper button{width:46px;height:46px}
+.stepper strong{font:600 26px/1.6 Georgia,serif;min-width:145px;text-align:center}
+.choices{margin:10px 0 20px}
+.choices button{border:1px solid #ead8c5;min-height:44px;width:31%;border-radius:14px;font-weight:600;font-size:14px}
+.fit{background:#f8ecdd;padding:14px;border-radius:15px;margin:10px 0 17px}
+.fit p{font-size:13px;margin-top:5px}
+#resizeNote{color:#964135}
+#sizing .note,.paper .note{font-size:12px;line-height:1.5;text-align:left;margin-top:12px}
+.paper{margin-bottom:16px}
+#cardTitle{font-size:19px}
+#total{color:#9b3540}
+.line{border-top:1px dashed #cfa893;margin:14px 0}
+.lineItem{padding:4px 0}
+.lineItem .unit{width:23px;height:23px;margin-right:10px}
+.lineItem .dots{flex:1;border-bottom:1px dotted #c29e88;margin:0 12px}
+.seqRow{margin-top:10px;justify-content:flex-start}
+.seqRow small{width:16%;font:12px/1 Arial;color:#856860}
+.key{border-radius:50%;text-align:center;font:bold 13px/1.6 Arial;border:4px solid;width:9.5%;margin-left:.9%;background:#fffcf8}
+@media(max-width:360px){
+  main{padding-left:12px;padding-right:12px}
+  .editor{padding:9px}
+  .shuffle{padding:0 9px}
+  #position{font-size:13px;min-width:103px}
+  .presets button{font-size:12px}
+  #sizing,.paper{padding:14px}
+  .key{font-size:12px;border-width:3px}
+  .choices button{font-size:13px}
+}
+@media(max-width:319px){
+  .row{flex-wrap:wrap}
+  .shuffle{margin:7px auto 0}
+  .stamp{display:none}
+  .stepper strong{min-width:116px;font-size:21px}
+  .center h2{font-size:20px}
+  .presets button,.hint{font-size:11px}
+}
+@media(max-height:720px){
+  .ring{max-width:255px;max-height:255px;margin-top:3px}
+  .editor{padding-top:7px;padding-bottom:8px}
+  #palette .unit{width:26px;height:26px}
+  #palette{margin-top:4px}
+}
+@media(prefers-reduced-motion:reduce){#beads button{transition:none}}
+
