@@ -1,5 +1,7 @@
 # 几点出门 · 行程倒推卡 v1.0.0
 
+[上架资料包（先解压）](./leave-on-time-listing.zip) · [名称、简介与权限](./listing/PUBLISH.md) · [图标](./listing/icon.png) · [封面](./listing/cover.jpg)
+
 [下载 RED Skill ZIP](./leave-on-time.zip) · [查看 SKILL.md](./SKILL.md)
 
 同一场面试，打车和地铁分别几点要出门？如果最早 6:50 才出得了门，能否留足 10 分钟？本技能将明确的当地到达截止时间、准备时间和路线区间换算为「何时开始准备、何时出门、到达区间、剩余时间、风险」；跨午夜会保留日期。
@@ -24,4 +26,3 @@
 - ZIP 根目录 `SKILL.md`，另含 `scripts/plan.py`。按 [redskillhub-upload 1.0.6](https://www.npmjs.com/package/redskillhub-upload/v/1.0.6) 的 [本地打包模块](https://unpkg.com/redskillhub-upload@1.0.6/cli/pack.mjs)验收：条目类型在许可范围内，单文件 ≤ 10 MiB，解压总计 ≤ 30 MiB；运行离线 `prepareBundle` 再打包后逐项比对，正文与脚本均一致。参考[公开创作实例](https://github.com/JackEngineer/red-skills)。
 - 本版 4,288 字节，解压 8,178 字节。SHA-256：`4efdf34b095a06c108b02f5bed4427ed316ee7a02efe5663be238467a2ac9656`。
 - 未在小红书后台上传、提审或上架，也未在真实用户的助手内安装。自动测试不等于不同模型一定正确理解自然语言。平台实时提示优先。
-

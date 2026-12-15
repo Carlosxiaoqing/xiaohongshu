@@ -1,5 +1,7 @@
 # 串珠配色室 · v1.0.0
 
+[上架资料包（先解压）](./bead-studio-listing.zip) · [名称、简介与权限](./listing/PUBLISH.md) · [图标](./listing/icon.png) · [封面](./listing/cover.jpg)
+
 [下载小工具 ZIP](./bead-studio-minitool.zip) · [界面预览](./preview.png)
 
 ![桃子乌龙手串在手机上的预览](./preview.png)
@@ -45,4 +47,3 @@ python3 verify.py
 npm install --prefix .qa --ignore-scripts @skillbuilder/miniapp-simulator@0.3.1 jszip@3.10.1
 SIM_NODE_MODULES="$PWD/.qa/node_modules" python3 simulator.py
 ```
-

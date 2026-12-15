@@ -2,11 +2,13 @@
 
 这是两个并列的交付目录。每项独立维护；请下载对应行的 ZIP，而不是仓库总包。GitHub 同步不等于小红书已上线。
 
+**上架资料包先解压一层**，内含原上传 ZIP、填写清单 PUBLISH.md、图标与封面。小工具与 RED Skill 分开上传；资料包本身不是平台代码包。
+
 | 类别 | 项目 | 功能 | 交付 |
 |---|---|---|---|
-| tool | [串珠配色室](tool/bead-studio/) | 逐颗配色、手围估算、用料和穿珠顺序 | [离线 H5 ZIP](tool/bead-studio/bead-studio-minitool.zip) |
+| tool | [串珠配色室](tool/bead-studio/) | 逐颗配色、手围估算、用料和穿珠顺序 | [离线 H5 ZIP](tool/bead-studio/bead-studio-minitool.zip) · [上架资料包（先解压）](tool/bead-studio/bead-studio-listing.zip) · [填写单](tool/bead-studio/listing/PUBLISH.md) |
 | tool | gulu-monsters | 原仓库作品，保留原路径 | [原有 ZIP](tool/gulu-monsters/gulu-monsters-minitool.zip) |
-| skill | [几点出门 · 行程倒推卡](skill/leave-on-time/) | 比较出发方案与到达风险 | [RED Skill ZIP](skill/leave-on-time/leave-on-time.zip) |
+| skill | [几点出门 · 行程倒推卡](skill/leave-on-time/) | 比较出发方案与到达风险 | [RED Skill ZIP](skill/leave-on-time/leave-on-time.zip) · [上架资料包（先解压）](skill/leave-on-time/leave-on-time-listing.zip) · [填写单](skill/leave-on-time/listing/PUBLISH.md) |
 
 ## 上传前
 
@@ -14,4 +16,3 @@
 - **skill/**：[SKILL.md 编写格式](https://agentskills.io/specification) · [RED Skill 发布工具](https://www.npmjs.com/package/redskillhub-upload/v/1.0.6) · [创服入口](https://creator.xiaohongshu.com/new/skill-hub)。ZIP 根目录 SKILL.md，按需附脚本；不与小工具离线包混传。
 
 新项目的详情页含复测脚本说明、样例、预期结果和未经验证的事项。由创作者在平台预览、确认并自行提交，具体权限和限制以当次页面为准。
-
