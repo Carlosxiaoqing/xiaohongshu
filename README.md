@@ -12,6 +12,7 @@
 | tool | [咕噜小怪兽](tool/gulu-monsters/README.md) | 叠牌三消；历史项目，运行和真机待验 | [原有 ZIP](tool/gulu-monsters/gulu-monsters-minitool.zip) · [填写说明](tool/gulu-monsters/PUBLISH.md)（无原上架资料包） |
 | skill | [几点出门 · 行程倒推卡](skill/leave-on-time/README.md) | 比较出发方案与到达风险 | [RED Skill ZIP](skill/leave-on-time/leave-on-time.zip) · [上架资料包（先解压）](skill/leave-on-time/leave-on-time-listing.zip) · [填写单](skill/leave-on-time/listing/PUBLISH.md) |
 | skill | [这笔谁来分](skill/trip-split/README.md) | 按每笔参与者均分，扣除已还款，核对到分 | [RED Skill ZIP](skill/trip-split/trip-split.zip) · [上架资料包（先解压）](skill/trip-split/trip-split-listing.zip) · [填写单](skill/trip-split/listing/PUBLISH.md) |
+| skill | [几点开火](skill/when-to-start-cooking/README.md) | 核对人手与厨具是否冲突，排出上桌时间表 | [RED Skill ZIP](skill/when-to-start-cooking/when-to-start-cooking.zip) · [上架资料包（先解压）](skill/when-to-start-cooking/when-to-start-cooking-listing.zip) · [填写单](skill/when-to-start-cooking/listing/PUBLISH.md) |
 
 ## 上传前
 
