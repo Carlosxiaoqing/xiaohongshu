@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>抽屉摆一摆</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<main>
+<header><span class="emblem" aria-hidden="true"><i></i><i></i></span><div><p class="overline">整理实验室  /  DRAWER LAB</p><h1>抽屉摆一摆</h1></div></header>
+<p class="lede">下单前先排一遍：同款收纳盒，转个方向能多放几只？</p>
+<p id="fallback" role="status">开启脚本即可计算平面排法。先量抽屉净宽和净深，再量盒子的最大外径。</p>
+<section id="editor" hidden aria-label="输入实测尺寸">
+  <div class="intro"><h2>量尺寸 <small>单位：cm</small></h2><button id="sample" class="outline" type="button">用示例尺寸</button></div>
+  <div class="pair">
+    <label>抽屉净宽<input id="dw" type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="40"><span class="error" id="dw-err" hidden></span></label>
+    <label>抽屉净深<input id="dd" type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="32"><span class="error" id="dd-err" hidden></span></label>
+  </div>
+  <div class="pair">
+    <label>单盒外宽<input id="bw" type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="12"><span class="error" id="bw-err" hidden></span></label>
+    <label>单盒外深<input id="bd" type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="8"><span class="error" id="bd-err" hidden></span></label>
+  </div>
+  <div class="pair reserve">
+    <label>盒间间隙<input id="gap" type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="0.5"><span class="error" id="gap-err" hidden></span></label>
+    <label>每边边距<input id="edge" type="text" maxlength="12" inputmode="decimal" autocomplete="off" value="0"><span class="error" id="edge-err" hidden></span></label>
+  </div>
+  <p class="hint">四边均留边距。把凸出的把手、滑轨和圆角算进实测，不要按抽屉外径填。</p>
+  <div class="actions"><label class="rotate"><input type="checkbox" id="rotate" checked>允许转 90°</label><button class="primary" id="calc" type="button">算一算</button></div>
+</section>
+<p id="pending" class="message" role="status" hidden></p>
+<section id="result" hidden aria-label="排版结果">
+  <div class="intro"><div><p class="overline" id="kind">本工具找到的排法</p><h2 id="count" role="status"></h2></div><span id="baseline"></span></div>
+  <div id="visual" hidden>
+    <p class="dims" id="rail"></p>
+    <div class="frame"><div id="plotWrap"><svg id="layout" role="img" preserveAspectRatio="xMidYMid meet"></svg></div></div>
+    <p class="dims front">↑ 抽屉正面（示意上方为最里侧）</p>
+    <div class="legend" id="legend"></div>
+    <ul id="bands"></ul>
+  </div>
+  <p class="summary" id="why"></p>
+</section>
+<footer>按矩形、一层、同款盒子做平面估算。<br>没测净高，拉出时的开口也需手量。刷新后不保存。</footer>
+</main></body></html>
