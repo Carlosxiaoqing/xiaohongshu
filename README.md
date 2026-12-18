@@ -14,6 +14,7 @@
 | skill | [几点出门 · 行程倒推卡](skill/leave-on-time/README.md) | 比较出发方案与到达风险 | [RED Skill ZIP](skill/leave-on-time/leave-on-time.zip) · [上架资料包（先解压）](skill/leave-on-time/leave-on-time-listing.zip) · [填写单](skill/leave-on-time/listing/PUBLISH.md) |
 | skill | [这笔谁来分](skill/trip-split/README.md) | 按每笔参与者均分，扣除已还款，核对到分 | [RED Skill ZIP](skill/trip-split/trip-split.zip) · [上架资料包（先解压）](skill/trip-split/trip-split-listing.zip) · [填写单](skill/trip-split/listing/PUBLISH.md) |
 | skill | [几点开火](skill/when-to-start-cooking/README.md) | 核对人手与厨具是否冲突，排出上桌时间表 | [RED Skill ZIP](skill/when-to-start-cooking/when-to-start-cooking.zip) · [上架资料包（先解压）](skill/when-to-start-cooking/when-to-start-cooking-listing.zip) · [填写单](skill/when-to-start-cooking/listing/PUBLISH.md) |
+| skill | [换线够不够](skill/yarn-switch-check/README.md) | 米码换算、分色核对余线与整团数 | [RED Skill ZIP](skill/yarn-switch-check/yarn-switch-check.zip) · [上架资料包（先解压）](skill/yarn-switch-check/yarn-switch-check-listing.zip) · [填写单](skill/yarn-switch-check/listing/PUBLISH.md) |
 
 ## 上传前
 
