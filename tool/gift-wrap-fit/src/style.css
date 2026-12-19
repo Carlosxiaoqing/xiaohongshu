@@ -1,0 +1,57 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:#f3eadc;color:#3b382d;-webkit-text-size-adjust:100%}
+body{margin:0;font:15px/1.52 "PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;background:linear-gradient(134deg,#fbf4e7,#f1e2d5);min-height:100vh}
+main{max-width:505px;margin:auto;padding:var(--safe-area-inset-top,0px) 17px calc(20px + var(--safe-area-inset-bottom,0px))}
+@supports(padding:env(safe-area-inset-top)){main{padding-top:var(--safe-area-inset-top,env(safe-area-inset-top));padding-bottom:calc(20px + var(--safe-area-inset-bottom,env(safe-area-inset-bottom)))}}
+h1,h2,h3,p{margin:0}
+header,.head,.row,.options,#strip{display:flex;align-items:center;justify-content:space-between}
+header{justify-content:flex-start;padding-top:26px}
+.brand{height:42px;width:42px;display:block;transform:rotate(-8deg);border:3px solid #983d2d;background:#da9e6d;border-radius:10px;margin-right:12px;position:relative;flex:none}
+.brand:before,.brand:after{position:absolute;content:'';background:#ffebc7}
+.brand:before{width:8px;left:14px;top:0;bottom:0}.brand:after{height:7px;top:14px;right:0;left:0}
+.brand i:before,.brand i:after{content:'';position:absolute;left:8px;top:-10px;width:11px;height:9px;border:3px solid #983d2d;border-radius:8px 8px 0 8px;transform:rotate(21deg)}
+.brand i:after{left:18px;transform:rotate(-21deg);border-radius:8px 8px 8px 0}
+.overline{font:bold 10px/1.45 Verdana,"Noto Sans CJK SC",sans-serif;letter-spacing:.08em;color:#85523e}
+h1{font:800 28px/1.34 "Songti SC","Noto Serif CJK SC",serif;letter-spacing:.06em}
+h2{font-size:18px}
+h3{font-size:14px;margin-top:8px}
+small,.muted,footer,#flaps{font-size:12px;color:#675444;font-weight:400}
+small{margin-left:5px}
+.lead{font-size:14px;margin:13px 0;color:#5c4a3e}
+section,#fallback,.notice{padding:13px 14px 15px;border:1px solid #dfccbc;border-radius:18px;background:#fffaf0;margin-bottom:13px}
+button,input{font:inherit;color:inherit}
+button{border:0;background:#f3e5d8;padding:0 10px;min-height:43px;border-radius:11px;cursor:pointer;touch-action:manipulation;font-size:14px;font-weight:700;-webkit-tap-highlight-color:transparent}
+button:active{opacity:.79}
+button:focus,input:focus{outline:2px dashed #8d4634;outline-offset:2px}
+#demo{font-size:12px;min-height:37px}
+.primary{background:#884335;color:white;width:47%;font-size:16px}
+.row{align-items:flex-start;margin-top:5px}
+.row label{width:48.7%;min-width:0;font-size:13px}
+.row.triple label{width:31.6%}
+.row input{display:block;width:100%;margin-top:2px;padding:3px 9px;background:#fffcf4;border:1px solid #b7a590;border-radius:8px;font-size:16px;min-height:41px}
+.row input[aria-invalid=true]{border:2px solid #ad4b2e}
+.row span{display:block;color:#a0402c;font-size:11px}
+.allowances{margin-top:8px}
+.allowances input{background:#f3e9db}
+.muted{margin:6px 0 0}
+.action{margin-top:10px}
+.rotate{font-size:14px;display:flex;align-items:center;min-height:43px;font-weight:600}
+.rotate input{width:19px;height:19px;margin:0 7px 0 0}
+#status{font:800 27px/1.4 "Songti SC","Noto Serif CJK SC",serif;margin-top:4px}
+.pill{font-size:12px;color:#5a472d;background:#f4dfb6;border-radius:10px;white-space:nowrap;padding:5px 8px}
+#cut{margin-top:8px;font-size:17px;font-weight:700}
+.options{margin:11px 0;align-items:stretch}
+.options button{width:48.7%;font-size:13px}
+.options button[aria-pressed=true]{background:#405547;color:#fff}
+.diagram{background:#f8efdf;border-radius:13px;border:1px solid #e5d7c4;padding:9px}
+#strip{height:29px;justify-content:flex-start;overflow:hidden;border-radius:5px;background:#e9dbcb;margin-top:7px}
+#strip span{height:100%;display:block;min-width:0;border-right:1px solid #fff6e4}
+#strip .side{background:#e6ae83}
+#strip .topview{background:#b7c7a8}
+#strip .join{background:#884335}
+#parts{list-style:none;padding:0;margin:7px 0 5px;font-size:12px;display:flex;flex-wrap:wrap}
+#parts li{margin:1px 10px 0 0}
+#flaps{border-top:1px dashed #d8c6ae;padding-top:5px}
+footer{text-align:center;line-height:1.65;margin-top:8px}
+@media(max-width:345px){main{padding-left:10px;padding-right:10px}section{padding-left:11px;padding-right:11px}h1{font-size:25px}}
