@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>礼物纸够不够</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<main>
+<header><span class="brand" aria-hidden="true"><i></i></span><div><p class="overline">小礼物工作台　/　WRAP DESK</p><h1>礼物纸够不够</h1></div></header>
+<p class="lead">别急着裁。先量长方盒，看看这张纸要不要转个方向。</p>
+<p id="fallback">开启 JavaScript 即可试算。先量盒子的长、宽、高，以及纸张两边的可用尺寸。</p>
+<section id="inputs" hidden aria-label="数值单位厘米">
+  <div class="head"><h2>量一下 <small>单位 cm</small></h2><button id="demo" type="button">恢复示例</button></div>
+  <h3>盒子外尺寸 <small>保持原顶面朝上</small></h3>
+  <div class="row triple">
+    <label>盒长<input type="text" id="l" inputmode="decimal" autocomplete="off" value="20" maxlength="12"><span id="l-e" hidden></span></label>
+    <label>盒宽<input type="text" id="w" inputmode="decimal" autocomplete="off" value="12" maxlength="12"><span id="w-e" hidden></span></label>
+    <label>盒高<input type="text" id="h" inputmode="decimal" autocomplete="off" value="6" maxlength="12"><span id="h-e" hidden></span></label>
+  </div>
+  <h3>纸张可用尺寸 <small>去掉破损和旧折边</small></h3>
+  <div class="row">
+    <label>纸横边<input type="text" id="x" inputmode="decimal" autocomplete="off" value="42" maxlength="12"><span id="x-e" hidden></span></label>
+    <label>纸竖边<input type="text" id="y" inputmode="decimal" autocomplete="off" value="30" maxlength="12"><span id="y-e" hidden></span></label>
+  </div>
+  <div class="row allowances">
+    <label>搭接余量<input type="text" id="s" inputmode="decimal" autocomplete="off" value="3" maxlength="12"><span id="s-e" hidden></span></label>
+    <label>每端额外余量<input type="text" id="f" inputmode="decimal" autocomplete="off" value="0" maxlength="12"><span id="f-e" hidden></span></label>
+  </div>
+  <p class="muted">每端先留盒高的 2/3（进到毫米），再加额外余量。</p>
+  <div class="head action"><label class="rotate"><input id="rotate" type="checkbox" checked>允许纸转 90°</label><button id="calc" class="primary" type="button">算一算</button></div>
+</section>
+<p class="notice" id="notice" role="status" hidden></p>
+<section id="results" hidden aria-label="包装纸计算结果">
+  <div class="head top">
+    <div><p class="overline" id="kind"></p><h2 id="status" role="status"></h2></div>
+    <span class="pill" id="turn"></span>
+  </div>
+  <p id="cut"></p>
+  <p id="left" class="muted"></p>
+  <div class="options" id="options" role="group" aria-label="改看另一种包法">
+    <button type="button" data-k="0" aria-pressed="true">折口留在盒长两端</button>
+    <button type="button" data-k="1" aria-pressed="false">折口留在盒宽两端</button>
+  </div>
+  <div class="diagram">
+    <p class="overline">绕盒一圈的纸面展开</p>
+    <div id="strip"></div>
+    <ul id="parts"></ul>
+    <p id="flaps"></p>
+  </div>
+</section>
+<footer>只试算一张纸直包长方盒。厚纸、特殊折法、方位图案需实物试折。<br>不会保存尺寸，不会自动裁纸。</footer>
+</main></body></html>
