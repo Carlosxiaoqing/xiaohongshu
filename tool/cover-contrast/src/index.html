@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>封面看得清吗</title>
+<link rel="stylesheet" href="./style.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<main>
+<header><span class="mark" aria-hidden="true">Aa</span><div><p class="tag">封面小样 / TYPE LAB</p><h1>封面看得清吗</h1></div></header>
+<p class="lead">把标题色和底色放在一起，看看缩小后还读不读得清。</p>
+<p id="fallback">开启 JavaScript 后可输入两种不透明的 sRGB 颜色，比较纯色字底对比度。</p>
+<div id="tool" hidden>
+<section class="stage" aria-label="封面预览">
+  <div class="line"><h2>试读封面</h2><button id="thumb" type="button" aria-pressed="false">看缩略图</button></div>
+  <div id="preview" class="preview"><p id="hero"></p><p class="sample-foot">这里是一行较小的说明文字</p></div>
+  <p id="stale" class="muted" hidden>色值正在输入，预览暂用上一组有效颜色。</p>
+  <label class="text">试排文字<input id="phrase" type="text" value="让标题更清楚" maxlength="32" autocomplete="off"></label>
+</section>
+<section class="editor" aria-label="设置颜色">
+  <div class="line"><h2>输入色值</h2><button id="swap" type="button">互换字底</button></div>
+  <div class="line pair">
+    <label>文字色<input id="fg" type="text" value="#657E72" maxlength="24" spellcheck="false" autocomplete="off"><span id="fg-error" hidden></span></label>
+    <label>纯底色<input id="bg" type="text" value="#E8EFE7" maxlength="24" spellcheck="false" autocomplete="off"><span id="bg-error" hidden></span></label>
+  </div>
+  <div class="example" aria-label="样例配色">
+    <button type="button" data-k="0">雾绿小字</button>
+    <button type="button" data-k="1">灰字边界</button>
+    <button type="button" data-k="2">黑白参考</button>
+    <button type="button" data-k="3">夜读模式</button>
+  </div>
+</section>
+<p id="invalid" class="muted panel" role="status" hidden>请先正确填写两个色值。当前没有有效检测结果。</p>
+<section id="results" aria-label="对比度结果">
+  <div class="line metric"><div><p class="tag">纯色对比</p><b id="ratio" role="status"></b></div><p id="hint" class="badge"></p></div>
+  <div class="checks"><p>普通文字 ≥ 4.5：<b id="normal"></b></p><p>大字 ≥ 3：<b id="large"></b></p></div>
+  <div id="fix" class="fix" hidden>
+    <div class="line"><p><span id="chip"></span>试试文字色 <b id="candidate"></b><small id="candidate-ratio"></small></p><button id="apply" type="button">用这个色</button></div>
+    <p class="muted">只调整文字色；背景不变。可先观察预览。</p>
+  </div>
+</section>
+</div>
+<footer>只检测不透明的纯色组合。照片、渐变、半透明和缩略图模糊不在计算范围。数字有舍入，是否达到线按原值判定。刷新不保存。</footer>
+</main></body></html>
