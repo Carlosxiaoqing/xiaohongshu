@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>相框卡纸怎么算</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<main class="shell">
+<header class="intro">
+<p class="eyebrow">装裱手记 <span>·</span> 量尺工具</p>
+<h1>相框卡纸<br class="narrow">怎么算</h1>
+<p class="tagline">一张画、一个框。量好尺寸，算清开窗和四条卡纸边。</p>
+</header>
+
+<div class="work">
+<section class="sheet measurements" aria-labelledby="measure">
+<p class="step">1 / 测量</p>
+<h2 id="measure">先量两组边</h2>
+<p class="note">全用毫米（mm）。装框时量框背面放卡纸的内槽，别照抄玻璃前面看得见的尺寸。</p>
+<form id="measure-form" novalidate>
+<fieldset>
+<legend>卡纸实际外尺寸</legend>
+<div class="pair">
+<label for="bw">宽 <input disabled id="bw" type="text" inputmode="decimal" autocomplete="off" value="240"></label>
+<label for="bh">高 <input disabled id="bh" type="text" inputmode="decimal" autocomplete="off" value="300"></label>
+</div>
+<p class="tip">先按实物预留装入余量，再填要裁的卡纸外尺寸。</p>
+</fieldset>
+<fieldset>
+<legend>照片或纸画实际尺寸</legend>
+<div class="pair">
+<label for="aw">宽 <input disabled id="aw" type="text" inputmode="decimal" autocomplete="off" value="160"></label>
+<label for="ah">高 <input disabled id="ah" type="text" inputmode="decimal" autocomplete="off" value="220"></label>
+</div>
+</fieldset>
+<fieldset>
+<legend>你想留下的边</legend>
+<div class="pair">
+<label for="lip">每边压住 <input disabled id="lip" type="text" inputmode="decimal" autocomplete="off" value="3"></label>
+<label for="weight">下边多留 <input disabled id="weight" type="text" inputmode="decimal" autocomplete="off" value="8"></label>
+</div>
+<p class="tip">压边是每一边被卡纸遮住的宽度。下边多留填 0，就是上下等宽。</p>
+</fieldset>
+<div class="actions">
+<button disabled id="calculate" type="submit">算开窗</button>
+<button disabled id="example" type="button">试填示例</button>
+</div>
+</form>
+<p class="status" id="status" role="status" aria-live="polite">示例：240 × 300 mm 卡纸装 160 × 220 mm 的画。</p>
+<noscript><p>脚本未开启，无法重新计算。示例每边压 3 mm，开窗为 154 × 214 mm；下边比上边多 8 mm，则四边为左 43、上 39、右 43、下 47 mm。</p></noscript>
+</section>
+
+<section class="sheet result" aria-labelledby="result-title">
+<p class="step">2 / 开窗图</p>
+<h2 id="result-title">卡纸裁线尺寸</h2>
+<p id="waiting" class="note">完成测量并计算后，这里会显示开窗及四边尺寸。</p>
+<div id="result" hidden>
+<p class="hero-number"><strong id="opening"></strong> <span>mm</span></p>
+<p class="tip">开窗：正面可见宽 × 高</p>
+<figure class="art">
+<svg id="diagram" viewBox="0 0 240 260" role="img" aria-label="卡纸开窗示意图">
+<title>卡纸、纸画和开窗的相对位置</title>
+<rect id="visual-board" class="art-board"></rect>
+<rect id="visual-paper" class="art-paper"></rect>
+<rect id="visual-window" class="art-window"></rect>
+</svg>
+<figcaption><span class="key-line">虚线：整张画</span><span class="key-fill">深色：开窗</span></figcaption>
+</figure>
+<dl class="borders">
+<div><dt>左</dt><dd id="left"></dd></div>
+<div><dt>上</dt><dd id="top"></dd></div>
+<div><dt>右</dt><dd id="right"></dd></div>
+<div><dt>下</dt><dd id="bottom"></dd></div>
+</dl>
+<p id="cut-note" class="cut-note"></p>
+<p id="fit-note" class="fit-note" hidden></p>
+</div>
+</section>
+</div>
+<footer>只用于平面、矩形纸画的尺寸比对。示意图不是 1:1 模板；下单或裁制前，用实物核对对角、厚度、框沿遮挡和签名。</footer>
+</main>
+</body>
+</html>
