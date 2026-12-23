@@ -1,0 +1,93 @@
+{
+  "candidate_batches": [
+    {
+      "items": [
+        "白棉衫",
+        "白衬衣"
+      ],
+      "max_c": 30,
+      "max_motion": "mild",
+      "matches": [
+        {
+          "name": "轻柔30",
+          "temp_c": 30,
+          "motion": "mild"
+        }
+      ],
+      "program_status": "within_limits",
+      "color": "white",
+      "fabric": "regular"
+    },
+    {
+      "items": [
+        "深色外衣"
+      ],
+      "max_c": 40,
+      "max_motion": "normal",
+      "matches": [
+        {
+          "name": "标准40",
+          "temp_c": 40,
+          "motion": "normal"
+        },
+        {
+          "name": "标准20",
+          "temp_c": 20,
+          "motion": "normal"
+        },
+        {
+          "name": "轻柔30",
+          "temp_c": 30,
+          "motion": "mild"
+        },
+        {
+          "name": "很轻柔40",
+          "temp_c": 40,
+          "motion": "very_mild"
+        }
+      ],
+      "program_status": "within_limits",
+      "color": "dark",
+      "fabric": "regular"
+    }
+  ],
+  "separate_candidates": [
+    {
+      "items": [
+        "新红衣"
+      ],
+      "max_c": 30,
+      "max_motion": "mild",
+      "matches": [
+        {
+          "name": "轻柔30",
+          "temp_c": 30,
+          "motion": "mild"
+        }
+      ],
+      "program_status": "within_limits",
+      "reasons": [
+        "dye_transfer_risk"
+      ]
+    }
+  ],
+  "not_machine": [
+    {
+      "name": "围巾",
+      "care": "hand_only"
+    },
+    {
+      "name": "皮饰外套",
+      "care": "professional_only"
+    }
+  ],
+  "hold": [
+    {
+      "name": "旧布袋",
+      "reasons": [
+        "care_missing"
+      ]
+    }
+  ],
+  "scope": "candidate_only_confirm_labels_and_machine_manual"
+}

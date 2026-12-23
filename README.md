@@ -19,6 +19,7 @@
 | skill | [几点开火](skill/when-to-start-cooking/README.md) | 核对人手与厨具是否冲突，排出上桌时间表 | [RED Skill ZIP](skill/when-to-start-cooking/when-to-start-cooking.zip) · [上架资料包（先解压）](skill/when-to-start-cooking/when-to-start-cooking-listing.zip) · [填写单](skill/when-to-start-cooking/listing/PUBLISH.md) |
 | skill | [换线够不够](skill/yarn-switch-check/README.md) | 米码换算、分色核对余线与整团数 | [RED Skill ZIP](skill/yarn-switch-check/yarn-switch-check.zip) · [上架资料包（先解压）](skill/yarn-switch-check/yarn-switch-check-listing.zip) · [填写单](skill/yarn-switch-check/listing/PUBLISH.md) |
 | skill | [冲印别裁错](skill/photo-print-preflight/README.md) | 比较相片满版裁切、留白与有效 PPI | [RED Skill ZIP](skill/photo-print-preflight/photo-print-preflight.zip) · [上架资料包（先解压）](skill/photo-print-preflight/photo-print-preflight-listing.zip) · [填写单](skill/photo-print-preflight/listing/PUBLISH.md) |
+| skill | [这几件能同洗吗](skill/laundry-load-check/README.md) | 核对衣物洗标上限、分篮和已知机洗程序 | [RED Skill ZIP](skill/laundry-load-check/laundry-load-check.zip) · [上架资料包（先解压）](skill/laundry-load-check/laundry-load-check-listing.zip) · [填写单](skill/laundry-load-check/listing/PUBLISH.md) |
 
 ## 上传前
 
