@@ -1,0 +1,17 @@
+{
+  "items": [
+    {"name":"白棉衫","care":"machine","max_c":40,"motion":"normal","color":"white","fabric":"regular","dye":"stable","restriction":"none","soiling":"normal"},
+    {"name":"白衬衣","care":"machine","max_c":30,"motion":"mild","color":"white","fabric":"regular","dye":"stable","restriction":"none","soiling":"normal"},
+    {"name":"深色外衣","care":"machine","max_c":40,"motion":"normal","color":"dark","fabric":"regular","dye":"stable","restriction":"none","soiling":"normal"},
+    {"name":"新红衣","care":"machine","max_c":30,"motion":"mild","color":"bright","fabric":"regular","dye":"new_or_bleeds","restriction":"none","soiling":"normal"},
+    {"name":"围巾","care":"hand_only"},
+    {"name":"皮饰外套","care":"professional_only"},
+    {"name":"旧布袋","care":null}
+  ],
+  "programs": [
+    {"name":"标准40","temp_c":40,"motion":"normal"},
+    {"name":"标准20","temp_c":20,"motion":"normal"},
+    {"name":"轻柔30","temp_c":30,"motion":"mild"},
+    {"name":"很轻柔40","temp_c":40,"motion":"very_mild"}
+  ]
+}
