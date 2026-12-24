@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>手账月历怎么画</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<main class="shell">
+<header class="mast">
+<p class="kicker">纸上日常 <span>·</span> 手账排格</p>
+<h1>手账月历怎么画</h1>
+<p>知道这个月要画几行、从哪一格开始写，落笔前先看一眼。</p>
+</header>
+<div class="workspace">
+<section class="controls sheet" aria-labelledby="setup">
+<p class="kicker">1 / 选月与格数</p>
+<h2 id="setup">这页准备留几行？</h2>
+<div class="input-row">
+<label for="year">公历年份
+<input id="year" value="2026" maxlength="6" inputmode="numeric" autocomplete="off" disabled>
+</label>
+<label for="month">月份
+<select id="month" disabled>
+<option value="1">1 月</option><option value="2">2 月</option><option value="3">3 月</option><option value="4">4 月</option>
+<option value="5">5 月</option><option value="6">6 月</option><option value="7">7 月</option><option value="8">8 月</option>
+<option value="9">9 月</option><option value="10">10 月</option><option value="11" selected>11 月</option><option value="12">12 月</option>
+</select>
+</label>
+<label for="capacity">每页日期行
+<select id="capacity" disabled>
+<option value="4">4 行</option><option value="5" selected>5 行</option><option value="6">6 行</option>
+</select>
+</label>
+</div>
+<p class="minor">最上面七个星期标题不计入日期行。</p>
+<fieldset>
+<legend>每周第一列</legend>
+<div class="week-choice">
+<button class="segment" id="mon" type="button" aria-pressed="true" disabled>周一</button>
+<button class="segment" id="sun" type="button" aria-pressed="false" disabled>周日</button>
+</div>
+</fieldset>
+<div class="quick">
+<button id="demo" type="button" disabled>试用示例</button>
+<button id="today" type="button" disabled>本机本月</button>
+</div>
+<p id="message" class="status" role="status">示例：2026 年 11 月，周一起需要 6 行。</p>
+<noscript><p>脚本未开启，无法计算其他月份。示例月份 1 日是周日：周一起为第 7 列，30 日要写第 6 行；周日起为第 1 列，5 行就够。</p></noscript>
+</section>
+<section class="sheet output" aria-labelledby="plan">
+<div class="result-head">
+<div><p class="kicker">2 / 落笔位置</p><h2 id="plan">月历排法</h2></div>
+<div class="arrows">
+<button id="back" type="button" aria-label="上个月" title="上个月" disabled>‹</button>
+<button id="next" type="button" aria-label="下个月" title="下个月" disabled>›</button>
+</div>
+</div>
+<p id="idle" class="minor">选择有效年月后将显示排格图。</p>
+<div id="result" hidden>
+<div class="readout">
+<strong id="month-label"></strong>
+<span id="rows-needed"></span>
+</div>
+<p id="verdict" class="verdict"></p>
+<table id="grid">
+<caption id="grid-title" class="sr-only">七列的公历月份，用日期行计算。</caption>
+<thead><tr id="day-head"></tr></thead>
+<tbody id="day-body"></tbody>
+</table>
+<p id="positions" class="positions"></p>
+<p class="minor legend"><span>虚线：本月空格</span><span>朱红：超出预留行</span></p>
+<p id="alternative" class="alternative"></p>
+</div>
+</section>
+</div>
+<footer>只按公历排格（1900–2199 年）。不读你的日历，不显示节假日、调休或农历，不同步或保存输入。</footer>
+</main>
+</body>
+</html>
